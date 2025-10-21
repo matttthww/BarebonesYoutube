@@ -12,7 +12,7 @@ func fetchVideoFromSearch(accessToken: String, query: String, completion: @escap
     let safeQuery = query.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? query
     
     print(accessToken)
-    let urlString = "https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=25&q=\(safeQuery)&key=AIzaSyAehlEpdV3fwu1hWDiavQyyWgT0zj_fS1s"
+    let urlString = "https://www.googleapis.com/youtube/v3/search?part=snippet&maxResults=25&q=\(safeQuery)&key=<your_key_here>"
     
     guard let url = URL(string: urlString) else {
         print("Invalid URL")
