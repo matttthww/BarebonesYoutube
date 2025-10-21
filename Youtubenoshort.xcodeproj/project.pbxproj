@@ -70,16 +70,6 @@
 			path = Youtubenoshort;
 			sourceTree = "<group>";
 		};
-		471BA0222E201008004CC402 /* YoutubenoshortTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = YoutubenoshortTests;
-			sourceTree = "<group>";
-		};
-		471BA02C2E201008004CC402 /* YoutubenoshortUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = YoutubenoshortUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -114,8 +104,6 @@
 			children = (
 				471BA0652E202A71004CC402 /* Info.plist */,
 				471BA0132E201007004CC402 /* Youtubenoshort */,
-				471BA0222E201008004CC402 /* YoutubenoshortTests */,
-				471BA02C2E201008004CC402 /* YoutubenoshortUITests */,
 				471BA0122E201007004CC402 /* Products */,
 				471BA0542E202183004CC402 /* client_177529895265-4uhtt7qe63db7njppnaas1br6lcqg0m9.apps.googleusercontent.com 2.plist */,
 			);
@@ -171,9 +159,6 @@
 			dependencies = (
 				471BA0212E201008004CC402 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				471BA0222E201008004CC402 /* YoutubenoshortTests */,
-			);
 			name = YoutubenoshortTests;
 			packageProductDependencies = (
 			);
@@ -193,9 +178,6 @@
 			);
 			dependencies = (
 				471BA02B2E201008004CC402 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				471BA02C2E201008004CC402 /* YoutubenoshortUITests */,
 			);
 			name = YoutubenoshortUITests;
 			packageProductDependencies = (
